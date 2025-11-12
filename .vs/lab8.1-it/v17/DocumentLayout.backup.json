@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Student\\lab8.1-it\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{ADD2A3FF-02B5-4595-B129-3C3E29EC792D}|lab8.1-it\\lab8.1-it.vcxproj|C:\\Student\\lab8.1-it\\lab8.1-it\\lab8.1-it.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{ADD2A3FF-02B5-4595-B129-3C3E29EC792D}|lab8.1-it\\lab8.1-it.vcxproj|solutionrelative:lab8.1-it\\lab8.1-it.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA60EC63-FE5B-7786-712A-2C040CEEE3DE}|UnitTest8.1-it\\UnitTest8.1-it.vcxproj|C:\\Student\\lab8.1-it\\UnitTest8.1-it\\UnitTest8.1-it.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{EA60EC63-FE5B-7786-712A-2C040CEEE3DE}|UnitTest8.1-it\\UnitTest8.1-it.vcxproj|solutionrelative:UnitTest8.1-it\\UnitTest8.1-it.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UnitTest8.1-it.cpp",
+              "DocumentMoniker": "C:\\Student\\lab8.1-it\\UnitTest8.1-it\\UnitTest8.1-it.cpp",
+              "RelativeDocumentMoniker": "UnitTest8.1-it\\UnitTest8.1-it.cpp",
+              "ToolTip": "C:\\Student\\lab8.1-it\\UnitTest8.1-it\\UnitTest8.1-it.cpp",
+              "RelativeToolTip": "UnitTest8.1-it\\UnitTest8.1-it.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-12T08:12:19.085Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "lab8.1-it.cpp",
+              "DocumentMoniker": "C:\\Student\\lab8.1-it\\lab8.1-it\\lab8.1-it.cpp",
+              "RelativeDocumentMoniker": "lab8.1-it\\lab8.1-it.cpp",
+              "ToolTip": "C:\\Student\\lab8.1-it\\lab8.1-it\\lab8.1-it.cpp",
+              "RelativeToolTip": "lab8.1-it\\lab8.1-it.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-11T13:10:28.317Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
